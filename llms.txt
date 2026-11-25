@@ -1,0 +1,19 @@
+# legal-session-inventory-typescript
+
+> Typed legal matter session inventory with zod request validation and a cutover path.
+
+## What this repository proves
+
+User outcome: Shows a typed decision that protects a legal user's current session while signing out the others.
+Use case: legal session inventory
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.session.list_for_user`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `src/session_inventory.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
